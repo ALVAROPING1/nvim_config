@@ -1,5 +1,5 @@
 return {
-    "sindrets/diffview.nvim",
+    "dlyongemallo/diffview-plus.nvim",
     event = false,
     cmd = { "DiffviewOpen", "DiffviewFileHistory" },
     keys = {

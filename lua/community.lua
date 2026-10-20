@@ -249,7 +249,7 @@ return {
             end,
         },
     },
-    { import = "astrocommunity.git.diffview-nvim" },
+    { import = "astrocommunity.git.diffview-plus-nvim" },
     { import = "astrocommunity.editing-support.nvim-treesitter-context" },
     { import = "astrocommunity.recipes.picker-lsp-mappings" },
     { import = "astrocommunity.motion.tabout-nvim" },
