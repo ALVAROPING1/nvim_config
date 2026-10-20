@@ -5,12 +5,10 @@ return {
     ---@module "lspconfig"
     ---@type lspconfig.settings.tinymist
     settings = {
-        tinymist = {
-            formatterIndentSize = 4,
-            formatterPrintWidth = 80,
-            formatterProseWrap = true,
-            lint = { enabled = true },
-        },
+        -- formatterIndentSize = 2,
+        -- formatterPrintWidth = 80,
+        formatterProseWrap = true,
+        lint = { enabled = true },
     },
     on_attach = function(client, bufnr)
         local function pin_root(root)
