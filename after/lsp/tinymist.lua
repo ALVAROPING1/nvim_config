@@ -6,7 +6,7 @@ return {
     ---@type lspconfig.settings.tinymist
     settings = {
         -- formatterIndentSize = 2,
-        -- formatterPrintWidth = 80,
+        formatterPrintWidth = 80,
         formatterProseWrap = true,
         lint = { enabled = true },
     },
