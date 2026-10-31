@@ -6,13 +6,6 @@ local ls = require("snippets.luasnips")
 local parse_snippet = ls.parse_snippet
 
 ---------------------------------------------------------------------------------------------------------------------------------
---- Personal imports
----------------------------------------------------------------------------------------------------------------------------------
-
-local data = require("snippets.latex.data")
-local utils = require("snippets.latex.utils")
-
----------------------------------------------------------------------------------------------------------------------------------
 --- Create snippets
 ---------------------------------------------------------------------------------------------------------------------------------
 
@@ -21,7 +14,6 @@ local snippets = {}
 local autosnippets = {
     parse_snippet({ trig = "tm", name = "Inline math" }, "\\$$1\\$"),
     parse_snippet({ trig = "dm", name = "Display math" }, "\\$\\$$1\\$\\$"),
-    utils.environment_snippet(data.envs.generic, data.envs.text, true),
 }
 
 return snippets, autosnippets

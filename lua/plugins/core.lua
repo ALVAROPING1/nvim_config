@@ -81,8 +81,7 @@ return {
             local filetype_functions = require("luasnip.extras.filetype_functions")
             opts.ft_func = filetype_functions.from_pos_or_filetype
             opts.load_ft_func = filetype_functions.extend_load_ft({
-                markdown = { "latex" },
-                norg = { "norg_meta", "latex" },
+                norg = { "norg_meta" },
                 tex = { "latex" },
             })
             opts.enable_autosnippets = true
