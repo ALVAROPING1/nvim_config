@@ -1,4 +1,4 @@
--- Config for the rust_analyzer (rust) language server
+-- Config for the ltex-plus (language/grammar) language server
 
 local words = {}
 for i = 1, 1000 do
