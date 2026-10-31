@@ -38,7 +38,7 @@ return {
         "barreiroleo/ltex_extra.nvim",
         branch = "dev",
         ft = { "tex", "latex", "typst" },
-        opts = { load_langs = { "es", "en-US" } },
+        opts = { load_langs = { "es", "en" } },
     },
     {
         "cappyzawa/trim.nvim",
