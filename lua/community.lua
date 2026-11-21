@@ -93,6 +93,7 @@ return {
     },
     { import = "astrocommunity.recipes.heirline-vscode-winbar" },
     { import = "astrocommunity.scrolling.satellite-nvim" },
+    { import = "astrocommunity.pack.nix" },
     { import = "astrocommunity.pack.json" },
     { import = "astrocommunity.pack.lua" },
     { import = "astrocommunity.pack.markdown" },
