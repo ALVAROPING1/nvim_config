@@ -87,6 +87,7 @@ return {
         ["<LocalLeader>r"] = { "<Cmd>lua require('snacks.image').hover()<CR>", desc = "Render image" },
     },
     i = {
+        ["<Esc>"] = { "<nop>" },
         ["<C-g>"] = { "<C-k>*", desc = "Type Greek characters" },
         -- <C-v> in insert mode means inserting the next character literally
         ["<M-j>"] = { "<C-v>j", desc = "Type j character" },
