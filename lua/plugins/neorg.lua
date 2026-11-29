@@ -43,6 +43,10 @@ return {
     cmd = "Neorg",
     keys = { { "<LocalLeader>n", "<Plug>(neorg.dirman.new-note)", desc = "[neorg] Create New Note" } },
     version = "*",
+    specs = not vim.g.is_nixos and nil or {
+        { "nvim-neorg/tree-sitter-norg",      enabled = false },
+        { "nvim-neorg/tree-sitter-norg-meta", enabled = false },
+    },
     dependencies = {
         "max397574/neorg-contexts",
         -- { "jmbuhr/otter.nvim", version = "v1.15.1" },
@@ -51,6 +55,7 @@ return {
     opts = {
         load = {
             ["core.defaults"] = { config = { disable = { "core.journal", "core.qol.toc", "core.looking-glass" } } },
+            ["core.integrations.treesitter"] = { config = { configure_parsers = not vim.g.is_nixos } },
             ["core.completion"] = { config = { engine = { module_name = "external.lsp-completion" } } },
             ["core.export"] = {},
             ["core.export.markdown"] = { config = { extensions = "all" } },

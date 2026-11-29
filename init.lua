@@ -31,5 +31,8 @@ if not pcall(require, "lazy") then
     vim.cmd.quit()
 end
 
+local fd = assert(io.open("/etc/os-release"), "r")
+vim.g.is_nixos = fd:read("*a"):match("nixos")
+fd:close()
 require("lazy_setup")
 require("polish")
