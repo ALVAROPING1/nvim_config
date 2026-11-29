@@ -62,6 +62,7 @@ local hl = {
     ["@keyword.directive.define"] = { link = "Define" },
     ["@string.special.url"] = { link = "@markup.link.url" },
     ["@variable.parameter.builtin"] = { link = "@variable.builtin" },
+    ["@variable"] = { link = "@variable.parameter" },
     -- LSP semantic tokens
     ["@lsp.type.operator.lua"] = { link = "@comment.documentation" },
     ["@lsp.type.marker.typst"] = { link = "@markup.list" },
