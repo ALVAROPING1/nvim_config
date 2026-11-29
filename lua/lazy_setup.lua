@@ -25,3 +25,8 @@ require("lazy").setup({
         },
     },
 } --[[@as LazyConfig]])
+
+-- Add system runtimepath dir after user dirs
+local rtp = vim.opt.rtp:get() --[[@as string[] ]]
+table.insert(rtp, 3, "/etc/xdg/nvim/")
+vim.opt.rtp = rtp
